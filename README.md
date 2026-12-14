@@ -112,6 +112,7 @@ This survey reviews the literature on the **causes, behaviors, and possible solu
 7. Context versus Prior Knowledge in Language Models, **ACL 2024**, [[Paper](https://arxiv.org/pdf/2404.04633)]
 8. Cutting Off the Head Ends the Conflict: A Mechanism for Interpreting and Mitigating Knowledge Conflicts in Language Models, **arXiv 2024**, [[Paper](https://arxiv.org/abs/2402.18154)]
 9. ConflictBank: A Benchmark for Evaluating the Influence of Knowledge Conflicts in LLM, _Su et al._, **arXiv 2024**, [[Paper](https://arxiv.org/abs/2408.12076)]
+10. When Abundance Conceals Weakness: Knowledge Conflict in Multilingual Models, _Zhao et al._, **arXiv 2026**, [[Paper](https://arxiv.org/abs/2601.07041)]
 
 ### I-iii: (Mitigating) Solutions
 
